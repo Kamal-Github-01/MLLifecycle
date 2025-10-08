@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetailML - Business Intelligence Platform</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .card {
+            margin-bottom: 20px;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="/">RetailML</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/dashboard">Dashboard</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-md-12 text-center mb-5">
+                <h1>RetailML Business Intelligence Platform</h1>
+                <p class="lead">Optimize your retail business with advanced machine learning</p>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <div class="feature-icon">📈</div>
+                        <h5 class="card-title">Sales Forecasting</h5>
+                        <p class="card-text">Predict future sales with our supervised learning models</p>
+                        <button class="btn btn-primary" onclick="location.href='/dashboard#forecast'">Try Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <div class="feature-icon">👥</div>
+                        <h5 class="card-title">Customer Segmentation</h5>
+                        <p class="card-text">Group customers using unsupervised learning</p>
+                        <button class="btn btn-primary" onclick="location.href='/dashboard#segment'">Try Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <div class="feature-icon">📦</div>
+                        <h5 class="card-title">Inventory Optimization</h5>
+                        <p class="card-text">Optimize inventory with reinforcement learning</p>
+                        <button class="btn btn-primary" onclick="location.href='/dashboard#inventory'">Try Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <div class="feature-icon">🎁</div>
+                        <h5 class="card-title">Product Recommendations</h5>
+                        <p class="card-text">Generate personalized recommendations</p>
+                        <button class="btn btn-primary" onclick="location.href='/dashboard#recommend'">Try Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-light py-4 mt-5">
+        <div class="container text-center">
+            <p>RetailML - Powered by Machine Learning</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
